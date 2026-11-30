@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Australia USD Entry Fees</title>
+<style>
+:root { --bg: #f6f8fa; --surface: #fff; --fg: #0f1f2e; --muted: #556677; --line: #d8e0e8; --accent: #0b3a63; }
+@media (prefers-color-scheme: dark) { :root { --bg: #0d1620; --surface: #15212d; --fg: #e6edf3; --muted: #9aabbc; --line: #2a3a4a; --accent: #8cc4ff; color-scheme: dark } }
+body { margin: 0; background: var(--bg); color: var(--fg); font: 16px/1.6 system-ui, -apple-system, "Segoe UI", sans-serif; padding: 28px 16px 56px; }
+main { max-width: 900px; margin: 0 auto; display: grid; gap: 32px; }
+h1 { margin: 0 0 6px; font-size: 1.7rem; line-height: 1.2; color: var(--accent); }
+h2 { margin: 0; font-size: 1.15rem; }
+p { margin: 0; max-width: 65ch; }
+.muted { color: var(--muted); }
+.box { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 16px 18px; display: grid; gap: 8px; }
+section { display: grid; gap: 10px; }
+img { display: block; width: 100%; height: auto; border: 1px solid var(--line); border-radius: 8px; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Australia USD account – row 98</h1>
+    <p class="muted">Checked on Staging, 30 Nov 2026. Red boxes show what to look at.</p>
+  </header>
+
+  <div class="box">
+    <h2>In short</h2>
+    <p>The USD bank account is already set up. To charge International QS 6,000 in USD: add a price in the <b>INTL</b> column in Entry fees, and create the event with region <b>International</b>.</p>
+  </div>
+
+  <section>
+    <h2>1. The USD account is already set</h2>
+    <p>Settings › Accounts &amp; NetSuite: International events in Australia go to <b>WSL Australia (USD CS)</b>.</p>
+    <img src="03-accounts-australia-usd.png" alt="International events in Australia go to WSL Australia (USD CS)">
+  </section>
+
+  <section>
+    <h2>2. Today the price is AUD</h2>
+    <p>Settings › Entry fees: International QS 6,000 is <b>AUD 525</b> for Australia, and the <b>INTL</b> (USD) price is empty.</p>
+    <img src="01-entry-fees-qs6000-intl.png" alt="QS 6,000 INT'L: AUD 525 in AUS/OCE, INTL empty">
+  </section>
+
+  <section>
+    <h2>3. Add a USD price in INTL</h2>
+    <p>Entry fees › Edit › INTL column (USD 350 is only an example).</p>
+    <img src="04-intl-price-usd350.png" alt="USD 350 in the INTL column">
+  </section>
+
+  <section>
+    <h2>4. Create the event with region International</h2>
+    <p>The event then charges <b>USD 350 from INTL</b>, paid into the Australia USD account.</p>
+    <img src="05-event-intl-region-fee.png" alt="Event in Western Australia, region International, entry fee USD 350 from INTL">
+  </section>
+
+  <p class="muted">Test price and test events were removed from Staging after the check.</p>
+</main>
+</body>
+</html>
